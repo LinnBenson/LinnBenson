@@ -42,7 +42,11 @@
 
 ---
 ## 在忙这些：
+- [ MIT: [LarExtend](https://github.com/LinnBenson/LarExtend) ] Laravel 插件式开发支持器，专注您的开发，其它流程交给 LarExtend 为您完成！
 - [ Apache-2.0: [S Key](https://github.com/LinnBenson/S-Key) ] 面向 Android 的输入法：以本地输入为基础，将翻译、AI 文字处理和语音输入放进键盘。
+- [ Apache-2.0: [S Picture](https://github.com/LinnBenson/S-Picture) ] 清爽的 Android 瀑布流与 NAS 相册（SMB / WebDAV / SFTP），支持自动备份与加密同步 · Clean waterfall gallery for local & NAS media on Android.
+- [ Apache-2.0: [S Remote](https://github.com/LinnBenson/S-Remote) ] 专为触屏与折叠屏打磨的 Android 远程桌面（RDP / VNC），自带键鼠合一触控全键盘、局域网副屏无线键鼠与动态自适应分辨率，流畅直连 Windows、Linux 与 Mac。
+- [ Apache-2.0: [Guardian](https://github.com/LinnBenson/Guardian) ] 专为 Windows 无人值守设备设计的 FRP 客户端，集节点管理、隧道映射、本机端口转发、网络监测与故障自愈于一体。
 
 ---
 ## 我会如何使用 AI：
